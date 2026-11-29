@@ -1,28 +1,24 @@
 {
-  "checkedAt": "2026-11-28",
+  "checkedAt": "2026-11-29",
   "policyVersion": 9,
   "catalogRevision": 91,
-  "candidatesChecked": 10,
+  "candidatesChecked": 6,
   "added": [],
   "withdrawn": [],
   "restored": [],
   "skipped": [
-    "AQXfbgBmxXE",
-    "GrBagnYT3mc",
-    "YkIqAYRg5IE",
-    "Ykwn11gtlR4",
-    "YsYYSq8tuB0",
-    "Yv1_nWIjMJU",
-    "ZHTcpx_XOPo",
-    "Zhwo17UGDhc",
-    "_5km00T0Pp0",
-    "_XUXJo1q3Ew"
+    "_sfTHTvfMWY",
+    "bEKLXVH6g4s",
+    "bQ6O7QPMPQA",
+    "bkiRDuNnJ90",
+    "c0AfMcDhFfM",
+    "ch6UnwUa2wU"
   ],
   "healthChecked": 60,
   "apiCalls": 27,
-  "seriesResolutions": 4,
+  "seriesResolutions": 2,
   "movieResolutions": 4,
-  "identityResolutions": 8,
+  "identityResolutions": 6,
   "identityErrors": 0,
   "channelErrors": [
     {
@@ -32,7 +28,7 @@
     }
   ],
   "pendingIdentities": 0,
-  "unchangedRechecks": 2,
+  "unchangedRechecks": 0,
   "rejectionsByReason": {
     "mixed_format_or_description_flag": 190,
     "live_region_or_age_restriction": 23,
