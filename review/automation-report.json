@@ -1,24 +1,27 @@
 {
-  "checkedAt": "2026-11-29",
+  "checkedAt": "2026-11-30",
   "policyVersion": 9,
   "catalogRevision": 91,
-  "candidatesChecked": 6,
+  "candidatesChecked": 9,
   "added": [],
   "withdrawn": [],
   "restored": [],
   "skipped": [
-    "_sfTHTvfMWY",
-    "bEKLXVH6g4s",
-    "bQ6O7QPMPQA",
-    "bkiRDuNnJ90",
-    "c0AfMcDhFfM",
-    "ch6UnwUa2wU"
+    "O_9CgHsjFMY",
+    "cn_cdtTJxP0",
+    "csTdjE1rQ4A",
+    "ctCsajNw52w",
+    "dNddn2xeRtk",
+    "eU9E-gSXxSY",
+    "ew1GGVQAxOw",
+    "fF8OaCs1IaY",
+    "fPZu3wmC6FE"
   ],
   "healthChecked": 60,
   "apiCalls": 27,
-  "seriesResolutions": 2,
-  "movieResolutions": 4,
-  "identityResolutions": 6,
+  "seriesResolutions": 3,
+  "movieResolutions": 5,
+  "identityResolutions": 8,
   "identityErrors": 0,
   "channelErrors": [
     {
@@ -30,7 +33,7 @@
   "pendingIdentities": 0,
   "unchangedRechecks": 0,
   "rejectionsByReason": {
-    "mixed_format_or_description_flag": 190,
+    "mixed_format_or_description_flag": 191,
     "live_region_or_age_restriction": 23,
     "coverage_title_not_explicit": 152,
     "audio_language_missing": 61,
@@ -42,6 +45,6 @@
     "movie_context_or_suffix_conflict": 8,
     "metadata_unavailable": 1
   },
-  "rejectionsTracked": 765,
+  "rejectionsTracked": 766,
   "archivesComplete": false
 }
