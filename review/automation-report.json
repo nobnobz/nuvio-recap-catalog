@@ -1,24 +1,32 @@
 {
-  "checkedAt": "2026-12-01",
+  "checkedAt": "2026-12-03",
   "policyVersion": 9,
   "catalogRevision": 92,
-  "candidatesChecked": 11,
-  "added": [
-    "YdL7tqkS9xk"
-  ],
+  "candidatesChecked": 20,
+  "added": [],
   "withdrawn": [],
   "restored": [],
   "skipped": [
-    "Dd858IcP8po",
-    "flPlgja2MzY",
-    "gE-_MhZjS84",
-    "gvXXaZKclBc",
-    "hBxx9C3Rj7E",
-    "hXQjsPq9doo",
-    "hj5iLn-kTA8",
-    "hoTXvsg7tp0",
+    "1knWJmudutU",
     "hv8ROUg68l8",
-    "vqjy9Eob4So"
+    "hw5grC9JhQg",
+    "irHGYZClcEo",
+    "iz4UOoiaKHs",
+    "k2A_sQiMLdw",
+    "n7zdVXldB4s",
+    "nGhxB4Jfhr0",
+    "njJi4ngEf6E",
+    "npCdpoNpMuk",
+    "pLe_u4HJPeE",
+    "pPhA5m127zo",
+    "prBLNYcIP6g",
+    "qqEcpjrPA0A",
+    "qznPddKgcS4",
+    "rht9P0bYSFI",
+    "ri46lMBEBuU",
+    "srdF3qN4HjQ",
+    "tLvRbLqXmMg",
+    "uPkeUJSWjsY"
   ],
   "healthChecked": 60,
   "apiCalls": 27,
@@ -33,8 +41,8 @@
       "reason": "uploads_playlist_not_found"
     }
   ],
-  "pendingIdentities": 1,
-  "unchangedRechecks": 0,
+  "pendingIdentities": 10,
+  "unchangedRechecks": 1,
   "rejectionsByReason": {
     "mixed_format_or_description_flag": 191,
     "live_region_or_age_restriction": 23,
