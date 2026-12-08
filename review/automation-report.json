@@ -1,28 +1,21 @@
 {
-  "checkedAt": "2026-12-07",
+  "checkedAt": "2026-12-08",
   "policyVersion": 9,
   "catalogRevision": 92,
-  "candidatesChecked": 10,
+  "candidatesChecked": 3,
   "added": [],
   "withdrawn": [],
   "restored": [],
   "skipped": [
-    "-ISf9Ob2UhI",
-    "GZVBAcPbs1U",
-    "cxwJOv_V4_I",
-    "g0Vib3YItZA",
-    "hOyuj9HG6uE",
-    "y2LABQGr_zk",
-    "yyfkSxLycwk",
-    "z8UaIzJbFLc",
-    "znLtIuNO4d0",
-    "zo_MUl05pUQ"
+    "Xic3faS00Qs",
+    "iIrotyfVO7U",
+    "tAiw6RKAHCA"
   ],
   "healthChecked": 60,
   "apiCalls": 27,
-  "seriesResolutions": 2,
-  "movieResolutions": 4,
-  "identityResolutions": 6,
+  "seriesResolutions": 0,
+  "movieResolutions": 0,
+  "identityResolutions": 0,
   "identityErrors": 0,
   "channelErrors": [
     {
@@ -40,12 +33,12 @@
     "audio_language_missing": 61,
     "series_identity_unresolved": 110,
     "coverage_context_or_suffix_conflict": 97,
-    "duration_outside_limits": 26,
+    "duration_outside_limits": 28,
     "movie_identity_unresolved": 110,
     "season_numbering_unverified": 1,
     "movie_context_or_suffix_conflict": 8,
     "metadata_unavailable": 1
   },
-  "rejectionsTracked": 783,
+  "rejectionsTracked": 785,
   "archivesComplete": false
 }
