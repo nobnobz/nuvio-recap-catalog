@@ -1,18 +1,16 @@
 {
-  "checkedAt": "2026-12-10",
+  "checkedAt": "2026-12-11",
   "policyVersion": 9,
-  "catalogRevision": 92,
-  "candidatesChecked": 6,
-  "added": [],
+  "catalogRevision": 93,
+  "candidatesChecked": 3,
+  "added": [
+    "gIDQrVaOb_c"
+  ],
   "withdrawn": [],
   "restored": [],
   "skipped": [
-    "MbVV82pHtb0",
-    "U1GRJoTHkak",
-    "VueJmYVpDUI",
-    "ZTTTnUaS_JY",
-    "d0eOFv4enJg",
-    "sKATGj69Q9Y"
+    "cq7Y2_EVWJc",
+    "imGXyeljRWg"
   ],
   "healthChecked": 60,
   "apiCalls": 27,
@@ -28,11 +26,11 @@
     }
   ],
   "pendingIdentities": 0,
-  "unchangedRechecks": 1,
+  "unchangedRechecks": 0,
   "rejectionsByReason": {
     "mixed_format_or_description_flag": 193,
     "live_region_or_age_restriction": 23,
-    "coverage_title_not_explicit": 153,
+    "coverage_title_not_explicit": 154,
     "audio_language_missing": 61,
     "series_identity_unresolved": 110,
     "coverage_context_or_suffix_conflict": 97,
@@ -42,6 +40,6 @@
     "movie_context_or_suffix_conflict": 8,
     "metadata_unavailable": 1
   },
-  "rejectionsTracked": 792,
+  "rejectionsTracked": 793,
   "archivesComplete": false
 }
