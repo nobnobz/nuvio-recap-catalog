@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 93,
+  "revision": 94,
   "channels": [
     {
       "id": "UC1Myj674wRVXB9I4c6Hm5zA",
@@ -8287,6 +8287,18 @@
       "durationSeconds": 261,
       "title": "The Angry Birds Movie in Minutes | Recap",
       "reviewedAt": "2026-12-11",
+      "enabled": true
+    },
+    {
+      "videoID": "GsHx8duuW1o",
+      "imdbID": "tt0087182",
+      "tmdbID": 841,
+      "mediaType": "movie",
+      "channelID": "UCgMJGv4cQl8-q71AyFeFmtg",
+      "language": "en",
+      "durationSeconds": 1427,
+      "title": "DUNE RECAP: Everything You Need to Know Before Dune 3!",
+      "reviewedAt": "2026-12-12",
       "enabled": true
     }
   ],
