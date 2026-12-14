@@ -197,6 +197,37 @@ class RuleTests(unittest.TestCase):
         description = 'Forget all of the major plot events in the original A Quiet Place (2018).'
         self.assertEqual(a.movie_coverage('A Quiet Place in Minutes | Recap', [older, newer], description), newer)
 
+    def test_sequel_promo_requires_independent_single_movie_scope(self):
+        lynch = {**MOVIE, 'imdbID': 'tt0087182', 'tmdbID': 841, 'aliases': ['Dune'], 'releaseYear': 1984}
+        villeneuve = {**MOVIE, 'imdbID': 'tt1160419', 'tmdbID': 438631, 'aliases': ['Dune', 'Dune: Part One'],
+                      'releaseYear': 2021}
+        promo = 'DUNE RECAP: Everything You Need to Know Before Dune 3!'
+        for description in ['', "Before watching Dune 3, catch up on Frank Herbert's 10,000-year epic.",
+                            'We recap Dune (2021) and Dune: Part Two (2024).',
+                            'Dune (1984) is available on Max.']:
+            with self.subTest(description=description):
+                self.assertIsNone(a.movie_coverage(promo, [lynch], description))
+        self.assertEqual(a.movie_coverage('Dune (1984) in Minutes | Movie Recap', [lynch]), lynch)
+        self.assertEqual(a.movie_coverage(
+            'Dune Recap: Everything You Need to Know Before Dune Part 2!',
+            [lynch, villeneuve], 'A recap of Dune (2021).'), villeneuve)
+        self.assertEqual(a.movie_coverage(
+            'Dune: Part One Recap | Must Watch Before Dune Part Two',
+            [villeneuve], 'This video recaps Dune: Part One.'), villeneuve)
+
+        escape = {**MOVIE, 'aliases': ['Escape Room'], 'releaseYear': 2019}
+        self.assertEqual(a.movie_coverage(
+            'Escape Room (2019) Recap | Everything You Need To Know Before Tournament of Champions Explained',
+            [escape], 'This recap video features every AND all deaths from Escape Room (2019) '
+                      'as well as dives into the mysterious backstory of the Minos corporation.'), escape)
+        self.assertIsNone(a.movie_coverage(
+            'Escape Room (2019) Movie Recap | Watch Before Escape Room 2',
+            [escape], 'We recap Escape Room (2017).'))
+        captain = {**MOVIE, 'aliases': ['Captain America: Brave New World']}
+        self.assertIsNone(a.movie_coverage(
+            'Captain America: Brave New World RECAP - Everything You Need to Know Before Cap 4!',
+            [captain], 'We recap The Winter Soldier, Civil War and The Falcon and the Winter Soldier.'))
+
     def test_registry_has_unique_exact_identities(self):
         data = json.loads((ROOT / 'catalog.json').read_text())
         series = json.loads((ROOT / 'series.json').read_text())
@@ -225,6 +256,16 @@ class AutomationTests(unittest.TestCase):
         _, _, report = a.run(catalog(), {}, [], {}, FakeAPI([item(title='Unknown Season 1 Recap | Trailer')]), '2026-09-07', Resolver())
         self.assertEqual(report['seriesResolutions'], 0)
         self.assertFalse(report['added'])
+
+    def test_ambiguous_movie_promo_does_not_consume_identity_budget(self):
+        class Resolver:
+            def resolve_movie(self, name):
+                raise AssertionError('Promotional title alone must not trigger a movie lookup')
+        video = item(title='DUNE RECAP: Everything You Need to Know Before Dune 3!')
+        result, _, report = a.run(catalog(), {}, [], {}, FakeAPI([video]), '2026-09-07', Resolver())
+        self.assertEqual(report['movieResolutions'], 0)
+        self.assertFalse(report['added'])
+        self.assertEqual(result['videos'], [])
 
     def test_monthly_retry_refreshes_previously_missing_season_number(self):
         class Resolver:
