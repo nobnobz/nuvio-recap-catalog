@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 95,
+  "revision": 96,
   "channels": [
     {
       "id": "UC1Myj674wRVXB9I4c6Hm5zA",
@@ -8300,6 +8300,18 @@
       "title": "DUNE RECAP: Everything You Need to Know Before Dune 3!",
       "reviewedAt": "2026-12-12",
       "enabled": false
+    },
+    {
+      "videoID": "Xg0SPVbs_Xk",
+      "imdbID": "tt6095472",
+      "tmdbID": 454640,
+      "mediaType": "movie",
+      "channelID": "UCwOhOMxCC4Bi54W255Sczmg",
+      "language": "en",
+      "durationSeconds": 218,
+      "title": "The Angry Birds Movie 2 in Minutes | Recap",
+      "reviewedAt": "2026-12-14",
+      "enabled": true
     }
   ],
   "updateURL": "https://nuvio-recaps.marvins-dashboard.workers.dev/v1/catalog.json"
