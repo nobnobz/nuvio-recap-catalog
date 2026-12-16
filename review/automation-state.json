@@ -5962,10 +5962,10 @@
     "series:supernatural": "2026-12-16",
     "movie:trying nikki character": "2026-12-16",
     "series:peacemaker": "2026-12-16",
-    "series:alice in borderland": "2026-11-16",
-    "series:the morning show": "2026-11-16",
-    "series:gossip girl": "2026-11-16",
-    "movie:full dcu": "2026-11-16",
+    "series:alice in borderland": "2026-12-16",
+    "series:the morning show": "2026-12-16",
+    "series:gossip girl": "2026-12-16",
+    "movie:full dcu": "2026-12-16",
     "movie:mortal kombat": "2026-11-17",
     "series:scandal": "2026-11-18",
     "movie:man of steel ultimate superman": "2026-11-17",
@@ -6010,7 +6010,7 @@
     "movie:jurassic park franchise": "2026-11-23",
     "movie:captain america brave new world": "2026-09-14",
     "series:gen v and the boys recap everything you need to know before": "2026-11-25",
-    "movie:alien": "2026-11-16",
+    "movie:alien": "2026-12-16",
     "movie:deadpool and wolverine": "2026-11-17",
     "series:antonia gentry and brianne howey recap ginny georgia": "2026-11-20",
     "movie:cross s1": "2026-11-22",
@@ -6232,7 +6232,7 @@
     "movie:hobbs shaw": "2026-09-14",
     "movie:the terminator": "2026-09-14",
     "movie:indiana jones and the kingdom of the crystal skull": "2026-09-14",
-    "movie:obsession": "2026-11-16",
+    "movie:obsession": "2026-12-16",
     "movie:x men origins wolverine": "2026-09-14",
     "movie:toy story 4": "2026-09-14",
     "movie:the avengers": "2026-09-14",
@@ -6443,7 +6443,7 @@
     "movie:godzilla minus 1": "2026-11-06",
     "movie:the cat in the hat": "2026-11-07",
     "series:rings of power recap everything you need to know before": "2026-12-10",
-    "series:the chosen": "2026-11-15",
+    "series:the chosen": "2026-12-16",
     "movie:meet the parents": "2026-11-18",
     "movie:meet the fockers": "2026-11-21",
     "movie:little fockers": "2026-11-22",
@@ -6451,7 +6451,8 @@
     "movie:once upon a time in hollywood": "2026-11-26",
     "movie:violent night": "2026-12-01",
     "movie:the angry birds movie": "2026-12-11",
-    "movie:the angry birds movie 2": "2026-12-14"
+    "movie:the angry birds movie 2": "2026-12-14",
+    "movie:dune part 1 2": "2026-12-16"
   },
   "series": [
     {
@@ -7624,18 +7625,7 @@
       ]
     }
   ],
-  "pending": {
-    "7ZoaZU853Jw": "UCnFL_hmp-nc-l2QlLzxZdhg",
-    "7uKFuzr1zDc": "UC1Myj674wRVXB9I4c6Hm5zA",
-    "7x1oOPVHTt8": "UCnFL_hmp-nc-l2QlLzxZdhg",
-    "8KkyZP90Qbk": "UCwOhOMxCC4Bi54W255Sczmg",
-    "8WfDFtKr8r0": "UCgMJGv4cQl8-q71AyFeFmtg",
-    "9VN_KyNa3kQ": "UCgMJGv4cQl8-q71AyFeFmtg",
-    "JShvGpX4tGA": "UCnFL_hmp-nc-l2QlLzxZdhg",
-    "MSPm24vcAWs": "UC1Myj674wRVXB9I4c6Hm5zA",
-    "Tg2WoGCnvK8": "UCnFL_hmp-nc-l2QlLzxZdhg",
-    "kB_zt9eRbiQ": "UCwOhOMxCC4Bi54W255Sczmg"
-  },
+  "pending": {},
   "checkedAt": "2026-12-16",
   "rejected": {
     "-07drzOov-M": {
@@ -16382,6 +16372,17 @@
       "audioLanguage": "en-US",
       "descriptionLead": "Avengers: Doomsday is finally here! So to prepare for the culmination of decades of movies and tv series, check out our full Marvel Cinematic Universe recap now!\n\nLetterboxd: [link]\nTwitter: [link]\nInstagram: [link]\nBuy merch: [link]\nWebsite: [link]\n\nIn Avengers: Doomsday, heroes from multiple universes—including the Avengers, Wakandans, New Avengers, Fantastic Four, and X-Men—converge to confront Doctor Doom as the multiverse collapses.\n\nAvengers: Doomsday stars Robert Downey Jr. as Victor von ",
       "flagExcerpt": "ap, and even recaps of the original Fox X-Men movies, including X-Men movie recap, X2 recap, X-Men: The Last Stand recap, X-Men: First Class recap, X-M"
+    },
+    "ydNlMrpj1aw": {
+      "channelID": "UCnFL_hmp-nc-l2QlLzxZdhg",
+      "title": "DUNE PART 1 & 2 Recap | Must Watch Before DUNE PART 3",
+      "reason": "movie_identity_unresolved",
+      "checkedAt": "2026-12-16",
+      "fingerprint": "cd1231ef437217108b9cbe4121616469646233951324347df545fb4a28137169",
+      "rulesSignature": "21b4bb10394cedd1551bcc66da5198ce916af69f420fec9b6ca2815b2e11551f",
+      "audioLanguage": "en-US",
+      "descriptionLead": "Dune: Part 3 is finally here! \n\nSo make sure to check out our Dune: Part 1 recap and Dune: Part 2 recap before watching Dune: Part 3.\n\nLetterboxd: [link]\nDiscord: [link]\nTwitter: [link]\nInstagram: [link]\nBuy merch: [link]\n\nA mythic and emotionally charged hero's journey, \"Dune\" tells the story of Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, who must travel to the most dangerous planet in the universe to ensure the future of his family and hi",
+      "flagExcerpt": "dune movie recap ending explained"
     }
   },
   "movies": [
