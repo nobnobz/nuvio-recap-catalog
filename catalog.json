@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 95,
+  "revision": 96,
   "channels": [
     {
       "id": "UC1Myj674wRVXB9I4c6Hm5zA",
@@ -8311,6 +8311,18 @@
       "durationSeconds": 218,
       "title": "The Angry Birds Movie 2 in Minutes | Recap",
       "reviewedAt": "2026-12-14",
+      "enabled": true
+    },
+    {
+      "videoID": "Hl_OBfc3Zuw",
+      "imdbID": "tt15239678",
+      "tmdbID": 693134,
+      "mediaType": "movie",
+      "channelID": "UCNCTxLZ3EKKry-oWgLlsYsw",
+      "language": "en",
+      "durationSeconds": 322,
+      "title": "Dune: Part 2 RECAP",
+      "reviewedAt": "2026-12-17",
       "enabled": true
     }
   ],
