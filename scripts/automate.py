@@ -22,7 +22,7 @@ import urllib.error
 ROOT = Path(__file__).resolve().parents[1]
 MAX_CALLS = 180
 ARCHIVE_PAGES = min(20, max(1, int(os.environ.get('RECAP_ARCHIVE_PAGES', '4'))))
-POLICY_VERSION = 9
+POLICY_VERSION = 10
 DISCOVERY_VERSION = 2
 REJECTION_RECHECK_DAYS = 30
 MAX_RECHECKS = 500
@@ -90,6 +90,8 @@ def movie_identity_matches(name, movie):
 def movie_description_hints(name, description):
     """Return source-film title/year mentions that are related to the heading."""
     patterns = [
+        r'\b(?:recaps?\s+of|(?:we|this video)\s+(?:recaps?|summari[sz]es?))\s+'
+        r'(?P<title>[^.!?\n(]{2,100}?)\s*\((?P<year>(?:19|20)\d{2})\)',
         r'\boriginal\s+(?P<title>[^.!?\n(]{2,100}?)\s*\((?P<year>(?:19|20)\d{2})\)',
         r'\b(?:events?|moments?|points?)\s+(?:in|of)\s+(?:(?:the|an?)\s+)?'
         r'(?:original\s+)?(?P<title>[^.!?\n(]{2,100}?)\s*\((?P<year>(?:19|20)\d{2})\)',
@@ -423,15 +425,44 @@ def valid_movie_suffix(suffix, name):
     return True
 
 
+def movie_format_is_explicit(title, parsed, description):
+    """Treat a sequel promo as framing, never as proof of the recapped film."""
+    name, suffix = parsed['name'], parsed['suffix']
+    if not valid_movie_suffix(suffix, name) or mixed_movie_format(title, description):
+        return False
+    if not re.search(r'\b(?:watch|everything you need to know)\s+before\b', suffix, re.I):
+        return True
+    # Look for an affirmative scope statement in the description, not a bare
+    # mention or a link to a different recap. Require a release year or an
+    # explicit installment (e.g. Part One) to disambiguate franchise names.
+    anchors = re.findall(
+        r'\b(?:recaps?\s+of|(?:we|this video)\s+(?:recaps?|summari[sz]es?)|'
+        r'(?:plot )?(?:events?|moments?|points?)\s+(?:in|of))\s+'
+        r'(?:the\s+original\s+|original\s+)?([^.!?\n]{2,100})(?=[.!?\n]|$)',
+        description, re.I)
+    anchors += re.findall(
+        r'\bthis recap video features (?:every and |all (?:of the )?)*'
+        r'(?:deaths|scenes|plot points) from ([^.!?\n]{2,100}?\((?:19|20)\d{2}\))'
+        r'(?=\s+as well as (?:dives|explores|explains)\b|\s*(?:[.!?\n]|$))', description, re.I)
+    exact = [anchor.strip(' \t"“”') for anchor in anchors]
+    keys = {movie_title_key(anchor) for anchor in exact}
+    if keys != {movie_title_key(name)}:
+        return False
+    years = {movie_year(anchor) for anchor in exact} - {None}
+    heading_year = movie_year(name)
+    if years:
+        return len(years) == 1 and (heading_year is None or heading_year in years)
+    installment = r'(?:\d{1,2}|one|two|three|four|five|six|seven|eight|nine|ten|ii|iii|iv|vi{0,3}|ix)'
+    return bool(re.search(r'\b(?:part|chapter|volume)\s+' + installment + r'\b', name, re.I))
+
+
 def movie_coverage(title, movies, description=''):
     parsed = parse_movie_title(title)
     if not parsed or not re.search(r'\brecap\b', title, re.I):
         return None
-    name, suffix = parsed['name'], parsed['suffix']
-    if not valid_movie_suffix(suffix, name):
-        return None
+    name = parsed['name']
     description = content_description(description)
-    if mixed_movie_format(title, description):
+    if not movie_format_is_explicit(title, parsed, description):
         return None
     identity_name = movie_identity_name(name, description)
     matches = [movie for movie in movies if movie_identity_matches(identity_name, movie)]
@@ -465,7 +496,7 @@ def rejection_reason(item, channel, series, movies=None):
     title, description = snippet.get('title', ''), content_description(snippet.get('description', ''))
     movie = parse_movie_title(title)
     if movie:
-        if not valid_movie_suffix(movie['suffix'], movie['name']) or mixed_movie_format(title, description):
+        if not movie_format_is_explicit(title, movie, description):
             return 'mixed_format_or_description_flag'
         if not any(movie_identity_matches(movie['name'], entry) for entry in movies):
             return 'movie_identity_unresolved'
@@ -866,8 +897,8 @@ def run(catalog, state, series, decisions, api, today, resolver=None, movies=Non
                 snippet.get('description', '')) is not None)
             parsed_movie = parse_movie_title(snippet.get('title', ''))
             movie_name = parsed_movie['name'] if parsed_movie else ''
-            movie_format_supported = bool(parsed_movie and valid_movie_suffix(parsed_movie['suffix'], movie_name) and
-                                          not mixed_movie_format(snippet.get('title', ''), content_description(snippet.get('description', ''))))
+            movie_format_supported = bool(parsed_movie and movie_format_is_explicit(
+                snippet.get('title', ''), parsed_movie, content_description(snippet.get('description', ''))))
             registered = any(normalize(series_name) in [normalize(a) for a in show['aliases']] for show in series)
             if format_supported and not registered and snippet.get('defaultAudioLanguage', '').lower().split('-')[0] == 'en':
                 identity_key = 'series:' + normalize(series_name)
