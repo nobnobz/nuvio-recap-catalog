@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 96,
+  "revision": 97,
   "channels": [
     {
       "id": "UC1Myj674wRVXB9I4c6Hm5zA",
@@ -8323,6 +8323,18 @@
       "durationSeconds": 322,
       "title": "Dune: Part 2 RECAP",
       "reviewedAt": "2026-12-17",
+      "enabled": true
+    },
+    {
+      "videoID": "TcsPLmRGYb8",
+      "imdbID": "tt2283362",
+      "tmdbID": 353486,
+      "mediaType": "movie",
+      "channelID": "UCwOhOMxCC4Bi54W255Sczmg",
+      "language": "en",
+      "durationSeconds": 188,
+      "title": "Jumanji: Welcome to the Jungle in Minutes | Recap",
+      "reviewedAt": "2026-12-21",
       "enabled": true
     }
   ],
