@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 97,
+  "revision": 98,
   "channels": [
     {
       "id": "UC1Myj674wRVXB9I4c6Hm5zA",
@@ -8335,6 +8335,20 @@
       "durationSeconds": 188,
       "title": "Jumanji: Welcome to the Jungle in Minutes | Recap",
       "reviewedAt": "2026-12-21",
+      "enabled": true
+    },
+    {
+      "videoID": "M7z-XRHPL5s",
+      "imdbID": "tt31938062",
+      "tmdbID": 250307,
+      "mediaType": "series",
+      "firstSeason": 1,
+      "lastSeason": 2,
+      "channelID": "UCx-KWLTKlB83hDI6UKECtJQ",
+      "language": "en",
+      "durationSeconds": 648,
+      "title": "The Pitt | Season 1 & 2 Recap | HBO Max",
+      "reviewedAt": "2026-12-24",
       "enabled": true
     }
   ],
