@@ -1,34 +1,27 @@
 {
-  "checkedAt": "2026-12-24",
+  "checkedAt": "2026-12-25",
   "policyVersion": 9,
-  "catalogRevision": 98,
-  "candidatesChecked": 16,
+  "catalogRevision": 99,
+  "candidatesChecked": 9,
   "added": [
-    "M7z-XRHPL5s"
+    "xWSdpkjLi9o"
   ],
   "withdrawn": [],
   "restored": [],
   "skipped": [
-    "MMQzqahrKN8",
-    "MbuXGXmrHFM",
-    "NQPXkp73qEc",
-    "Nb5a-D89na4",
-    "OFN3iBriAcM",
-    "Opr0pleefos",
-    "P7cxgunKTnw",
-    "Patn0kCrL3k",
-    "Uy6U051gNrU",
-    "WtCv3C_bGhU",
-    "XKvOcQV6E5c",
-    "YrL0uwotu-E",
-    "iaSHPkw741A",
-    "tjnYV-MdhO0",
-    "xWSdpkjLi9o"
+    "PblalSQSksU",
+    "Pi8U3N9DmRw",
+    "QO_9pNsqA34",
+    "RXp2WSUIasc",
+    "RXvQVsSgT6s",
+    "SbKRzdHoniM",
+    "Sgc4oQoOq-Q",
+    "Xb6CRNM31Ic"
   ],
   "healthChecked": 60,
   "apiCalls": 27,
-  "seriesResolutions": 4,
-  "movieResolutions": 4,
+  "seriesResolutions": 3,
+  "movieResolutions": 5,
   "identityResolutions": 8,
   "identityErrors": 0,
   "channelErrors": [
@@ -38,8 +31,8 @@
       "reason": "uploads_playlist_not_found"
     }
   ],
-  "pendingIdentities": 1,
-  "unchangedRechecks": 0,
+  "pendingIdentities": 0,
+  "unchangedRechecks": 1,
   "rejectionsByReason": {
     "mixed_format_or_description_flag": 193,
     "live_region_or_age_restriction": 23,
@@ -48,12 +41,12 @@
     "series_identity_unresolved": 110,
     "coverage_context_or_suffix_conflict": 97,
     "duration_outside_limits": 37,
-    "movie_identity_unresolved": 111,
+    "movie_identity_unresolved": 110,
     "unavailable_or_not_embeddable": 1,
     "season_numbering_unverified": 1,
     "movie_context_or_suffix_conflict": 8,
     "metadata_unavailable": 1
   },
-  "rejectionsTracked": 797,
+  "rejectionsTracked": 796,
   "archivesComplete": false
 }

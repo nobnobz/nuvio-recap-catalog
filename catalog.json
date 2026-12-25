@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 98,
+  "revision": 99,
   "channels": [
     {
       "id": "UC1Myj674wRVXB9I4c6Hm5zA",
@@ -8349,6 +8349,18 @@
       "durationSeconds": 648,
       "title": "The Pitt | Season 1 & 2 Recap | HBO Max",
       "reviewedAt": "2026-12-24",
+      "enabled": true
+    },
+    {
+      "videoID": "xWSdpkjLi9o",
+      "imdbID": "tt7975244",
+      "tmdbID": 512200,
+      "mediaType": "movie",
+      "channelID": "UCwOhOMxCC4Bi54W255Sczmg",
+      "language": "en",
+      "durationSeconds": 217,
+      "title": "Jumanji: The Next Level in Minutes | Recap",
+      "reviewedAt": "2026-12-25",
       "enabled": true
     }
   ],
