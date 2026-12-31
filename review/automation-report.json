@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-30",
+  "checkedAt": "2026-12-31",
   "policyVersion": 9,
   "catalogRevision": 99,
   "candidatesChecked": 9,
@@ -7,21 +7,21 @@
   "withdrawn": [],
   "restored": [],
   "skipped": [
-    "O_9CgHsjFMY",
-    "cn_cdtTJxP0",
-    "csTdjE1rQ4A",
-    "ctCsajNw52w",
-    "dNddn2xeRtk",
-    "eU9E-gSXxSY",
-    "ew1GGVQAxOw",
-    "fF8OaCs1IaY",
-    "fPZu3wmC6FE"
+    "Dd858IcP8po",
+    "flPlgja2MzY",
+    "gE-_MhZjS84",
+    "gvXXaZKclBc",
+    "hBxx9C3Rj7E",
+    "hXQjsPq9doo",
+    "hj5iLn-kTA8",
+    "hoTXvsg7tp0",
+    "vqjy9Eob4So"
   ],
   "healthChecked": 60,
   "apiCalls": 27,
-  "seriesResolutions": 3,
-  "movieResolutions": 5,
-  "identityResolutions": 8,
+  "seriesResolutions": 4,
+  "movieResolutions": 3,
+  "identityResolutions": 7,
   "identityErrors": 0,
   "channelErrors": [
     {
